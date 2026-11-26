@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: "Inter", sans-serif;
+    overscroll-behavior: none;
+  }
+}
+
+.tabular-nums {
+  font-feature-settings: "tnum" 1, "cv05" 1;
+}

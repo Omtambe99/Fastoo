@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Plus+Jakarta+Sans:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-error-container": "#93000a", "inverse-on-surface": "#eaf1ff", "outline-variant": "#c3c6d7", "surface-variant": "#d3e4fe", "primary-container": "#2563eb", "error-container": "#ffdad6", "on-secondary-fixed-variant": "#3f465c", "surface-container-low": "#eff4ff", "surface-container-lowest": "#ffffff", "tertiary-fixed-dim": "#4edea3", "on-secondary-fixed": "#131b2e", "surface": "#f8f9ff", "inverse-surface": "#213145", "surface-dim": "#cbdbf5", "on-tertiary-fixed-variant": "#005236", "error": "#ba1a1a", "on-surface-variant": "#434655", "on-primary": "#ffffff", "surface-container-highest": "#d3e4fe", "secondary-fixed-dim": "#bec6e0", "on-error": "#ffffff", "on-tertiary-fixed": "#002113", "primary-fixed": "#dbe1ff", "on-primary-fixed-variant": "#003ea8", "on-secondary": "#ffffff", "secondary": "#565e74", "on-background": "#0b1c30", "inverse-primary": "#b4c5ff", "tertiary-container": "#007d55", "surface-bright": "#f8f9ff", "tertiary": "#006242", "on-primary-fixed": "#00174b", "on-secondary-container": "#5c647a", "secondary-fixed": "#dae2fd", "primary-fixed-dim": "#b4c5ff", "on-tertiary-container": "#bdffdb", "primary": "#004ac6", "tertiary-fixed": "#6ffbbe", "on-primary-container": "#eeefff", "outline": "#737686", "surface-container-high": "#dce9ff", "background": "#f8f9ff", "surface-container": "#e5eeff", "surface-tint": "#0053db", "on-surface": "#0b1c30", "on-tertiary": "#ffffff", "secondary-container": "#dae2fd" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-lg": "1.5rem", "gutter": "1.5rem", "margin": "3rem", "margin-mobile": "1rem", "space-md": "1rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "space-xl": "2.5rem", "gutter-mobile": "1rem" }, "fontFamily": { "display-mobile": ["Plus Jakarta Sans"], "label-sm": ["Inter"], "body-lg": ["Inter"], "display": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "body-sm": ["Inter"], "body-md": ["Inter"], "headline-lg": ["Plus Jakarta Sans"], "title": ["Plus Jakarta Sans"], "label-md": ["Inter"], "mono-data": ["Inter"], "headline-sm": ["Plus Jakarta Sans"] }, "fontSize": { "display-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.025em", "fontWeight": "700" }], "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "600" }], "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "400" }], "display": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "700" }], "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }], "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "title": ["16px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" }], "mono-data": ["13px", { "lineHeight": "18px", "letterSpacing": "0em", "fontWeight": "500" }], "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/95 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-28 max-w-[1440px] mx-auto px-margin flex flex-col justify-between py-space-xs"><div class="flex items-center justify-between gap-gutter pt-space-xs"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-sm"><img alt="Fastoo Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDFB7A-t8HQrryTrYIsA-eoBgXkFpiyEWu5vyUxUh2We_jA1RwVABK13vAVO5cPJzYDkx4PpI5DnBfk8H2KWdJdNebjrhq0jEbs5KEDqgfotzd_C0jxCaC7i6kxY4Nyww1loPXIAaIUEyeRxr9eyGegECzRtm8HsIfO54n_uk78gruwS6Uod47LMljIWwujc-quEEMtCHRbucH9D5NY-DkMgiXH8uWauGOiwj1iGe_S"/><div class="flex flex-col"><span class="font-title text-title font-bold tracking-tight text-on-surface leading-none">fastoo</span><span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Electronics & Gadgets</span></div></div><nav class="hidden xl:flex items-center gap-space-md ml-space-sm" data-active-classes="text-primary font-bold"><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="flagship-store" href="#">Flagship Store</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="catalog-and-search" href="#">Catalog & Search</a><a aria-current="page" class="transition-colors text-primary font-bold" data-path="product-pdp" href="#">Product PDP</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="cart-and-checkout" href="#">Cart & Checkout</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="my-orders" href="#">My Orders</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-path="admin-console" href="#">Admin Console</a></nav></div><div class="hidden md:flex items-center flex-1 max-w-lg mx-space-sm"><div class="w-full flex items-center justify-between bg-surface-container-low px-space-md py-space-xs rounded-full shadow-[0_1px_4px_rgba(0,0,0,0.02)]"><div class="flex items-center gap-space-xs flex-1"><span class="material-symbols-outlined text-secondary text-[18px]">search</span><input class="w-full bg-transparent border-0 font-body-sm text-body-sm text-on-surface placeholder:text-secondary focus:outline-none" placeholder="Search smartphones, M3 laptops, ANC headphones, smart rings..." type="text"/></div><kbd class="px-space-xs py-0.5 rounded bg-surface-container-lowest font-mono-data text-label-sm text-secondary shadow-[0_1px_2px_rgba(0,0,0,0.05)]">⌘K</kbd></div></div><div class="flex items-center gap-space-md"><div class="hidden lg:flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-surface-container-low"><span class="material-symbols-outlined text-primary text-[18px]">location_on</span><span class="font-label-md text-label-md text-on-surface">Mumbai 400001</span></div><button class="relative p-space-xs text-on-surface hover:bg-surface-container-low rounded-full transition-colors"><span class="material-symbols-outlined text-[22px]">favorite</span><span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-primary text-on-primary font-label-sm text-[10px] flex items-center justify-center">2</span></button><a class="flex items-center gap-space-xs bg-surface-container-low hover:bg-surface-container-high px-space-md py-space-xs rounded-full transition-all" data-path="cart-and-checkout" href="#"><span class="material-symbols-outlined text-primary text-[20px]">shopping_bag</span><span class="px-space-xs py-0.5 rounded-full bg-primary text-on-primary font-label-sm text-[10px]">3</span><span class="font-mono-data text-label-md text-on-surface font-semibold">₹1,42,890</span></a><div class="flex items-center gap-space-xs pl-space-xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGDSvGX_OIRCr5T7quvCMJxQl2G_lI2lLQ--I2kVNLpWgTlm7IcnFft59XYyJ-kgcugSvQF8pYQHNGtD2TUeoCITQgAcL7QwT-QvAJpGMvyqt-FBGWKCIfGjYduNSpe1aGixWztkKZe3J7fDZ-8y9-ljaCeOLhgEqs-WVYs67JX8OvJSgQBm_INOz_amfE7h8EsYjIPrT8bEw3_1WP-CDypZ2jL7rIJSE8RQnAeW8"/><span class="hidden sm:inline font-label-md text-label-md text-on-surface font-medium">Aarav K.</span></div></div></div><div class="flex items-center gap-space-md overflow-x-auto pb-space-xs pt-space-xs text-on-surface-variant"><span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider shrink-0">Categories:</span><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary whitespace-nowrap transition-colors" href="#">Smartphones & Foldables</a><span class="text-outline-variant font-label-sm">•</span><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary whitespace-nowrap transition-colors" href="#">Pro Audio & IEMs</a><span class="text-outline-variant font-label-sm">•</span><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary whitespace-nowrap transition-colors" href="#">Ultrabooks & Silicon</a><span class="text-outline-variant font-label-sm">•</span><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary whitespace-nowrap transition-colors" href="#">Wearables & Rings</a><span class="text-outline-variant font-label-sm">•</span><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary whitespace-nowrap transition-colors" href="#">Charging & GaN</a><span class="text-outline-variant font-label-sm">•</span><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary whitespace-nowrap transition-colors" href="#">Precision Tools</a></div></div></header><main class="w-full pt-28 bg-surface-container-lowest min-h-screen"><div class="flex flex-col w-full">
+<!-- Subtle Ambient Glow -->
+<div class="relative w-full overflow-hidden">
+<div class="absolute top-0 right-1/4 w-[600px] h-[600px] bg-primary/5 rounded-full blur-3xl pointer-events-none -z-10"></div>
+<div class="absolute top-80 left-10 w-[400px] h-[400px] bg-tertiary/5 rounded-full blur-3xl pointer-events-none -z-10"></div>
+<div class="max-w-[1440px] mx-auto px-margin py-space-md">
+<!-- Breadcrumb Navigation -->
+<nav aria-label="Breadcrumb" class="flex items-center gap-space-xs text-on-surface-variant font-label-md text-label-md mb-space-lg">
+<a class="hover:text-primary transition-colors" href="#">Home</a>
+<span class="material-symbols-outlined text-[14px] text-outline">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="#">Smartphones & Foldables</a>
+<span class="material-symbols-outlined text-[14px] text-outline">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="#">Fastoo</a>
+<span class="material-symbols-outlined text-[14px] text-outline">chevron_right</span>
+<span class="text-on-surface font-semibold">Fastoo One (Gen 2)</span>
+</nav>
+<!-- Main PDP 2-Column Core -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Left Column: Gallery & Engineering Visuals (7 Cols) -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<!-- Main Canvas Display -->
+<div class="relative w-full aspect-[4/3] rounded-xl bg-surface-container-lowest shadow-sm flex items-center justify-center overflow-hidden group">
+<!-- Active Featured Image Placeholder -->
+<img class="w-full h-full object-contain p-space-lg transition-transform duration-500 group-hover:scale-105" data-alt="Futuristic flagship smartphone Fastoo One Gen 2 displaying a sleek translucent glass back cover revealing industrial micro-components and illuminated glyph light strips. High-precision matte titanium frame with chamfered edges, minimalist industrial studio product photography on clean surgical white background with soft diffused ambient shadows." id="main-gallery-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAc2E208OfozRzl1MRz0gAQzXWeUCDAHsymVeL_-X45nu9PC9lMXHAmv0PM6CGubetK6EQQRDvCi7eSg9X-2tTtiv95v-PAeTOJVbykimFuS2y9RTPBhyeDRTWMb7cY86O68mRuqhXgDe6g12ajePe7Ds3kM0HsuVxGfi3N06e-Wi6hWFzW69qdCPDjEd1THoDM7X6P3CJ7SZk7QGwe9VNanGHqZFiinbCM6vz1O2k"/>
+<!-- Top Overlays -->
+<div class="absolute top-space-md left-space-md flex items-center gap-space-xs">
+<span class="px-space-sm py-1 rounded-full bg-surface-container-highest text-on-surface font-mono-data text-label-sm uppercase tracking-wider shadow-sm">
+                Specimen 02 // Engineering Master
+              </span>
+<span class="px-space-sm py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold shadow-sm flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary animate-pulse"></span>
+                Silicon v3
+              </span>
+</div>
+<!-- 360 & High-Res Micro Actions -->
+<div class="absolute bottom-space-md right-space-md flex items-center gap-space-xs">
+<button class="flex items-center gap-1.5 bg-surface-container-lowest/90 backdrop-blur-md px-space-sm py-1.5 rounded-full shadow-sm text-on-surface hover:bg-surface-container-high transition-colors font-label-md text-label-md">
+<span class="material-symbols-outlined text-[18px] text-primary">360</span>
+<span>360° Interactive</span>
+</button>
+<button class="p-2 bg-surface-container-lowest/90 backdrop-blur-md rounded-full shadow-sm text-on-surface hover:bg-surface-container-high transition-colors" title="Zoom In">
+<span class="material-symbols-outlined text-[18px]">zoom_in</span>
+</button>
+</div>
+</div>
+<!-- 5 Thumbnail Gallery Switcher -->
+<div class="grid grid-cols-5 gap-space-xs">
+<button class="gallery-thumb group active relative aspect-square rounded-lg bg-surface-container-lowest p-space-xs shadow-sm flex flex-col justify-between overflow-hidden transition-all ring-2 ring-primary" onclick="updateGallery(0, this)">
+<img class="w-full h-full object-contain pointer-events-none" data-alt="Rear angle perspective of Fastoo One Gen 2 showing symmetric translucent geometric glyph lighting system glowing softly white through frosted sapphire glass." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7HZYXf-hQFJuXVoIcAZV7o42Ud8qn5VSrQKsc5NpcbYaTRuLerciw-8iZ5AGC5yCLZxEwyc6tVc7ukq1uPC0YlCK4M0FCNRcdKHH-XLkABGpyoawm0blKybN8OvDDrlYi2i0VbkvwJ4BT1onCft-hMu_GThPbrL6ThiT9D9ObFIExvd3k-bQMBc1lrRT9OxaNaFgTI0V--sOsya69MK-GA_-6tWWPxCYUmV7OF90"/>
+<span class="sr-only">Translucent Rear View</span>
+<div class="absolute inset-x-0 bottom-0 py-0.5 bg-surface-container-highest/90 backdrop-blur-xs text-center font-mono-data text-[9px] text-on-surface truncate px-1">
+                Rear Glyph
+              </div>
+</button>
+<button class="gallery-thumb group relative aspect-square rounded-lg bg-surface-container-lowest p-space-xs shadow-sm flex flex-col justify-between overflow-hidden transition-all hover:bg-surface-container-low" onclick="updateGallery(1, this)">
+<img class="w-full h-full object-contain pointer-events-none" data-alt="Extreme macro close-up of matte aerospace grade titanium side rails showing antenna band injection and precision milled volume rocker, 7.8mm razor slim profile." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtK7jPHtoYx6dUOOQDabbGasOoID0gns56DoxOS1YiLvG0t6eyjxjmsBoePsHDRETZBuCKymcRTIY5PTUrJicgnKdhO4NDh8KtWpTC7utjp6e5Iub8kERFJ9TFYslcyHtOD0-D0skSgU8pNcjUnNxIvkgD2SVK3J2CKrSnEpduby_R9Zm81iFO_r5RLoXfxUqm6jKFGYzvHX3SngqFZ4VCgorcAOf247bt8kNcAkg"/>
+<span class="sr-only">Matte Titanium Edge 7.8mm</span>
+<div class="absolute inset-x-0 bottom-0 py-0.5 bg-surface-container-highest/90 backdrop-blur-xs text-center font-mono-data text-[9px] text-on-surface truncate px-1">
+                7.8mm Edge
+              </div>
+</button>
+<button class="gallery-thumb group relative aspect-square rounded-lg bg-surface-container-lowest p-space-xs shadow-sm flex flex-col justify-between overflow-hidden transition-all hover:bg-surface-container-low" onclick="updateGallery(2, this)">
+<img class="w-full h-full object-contain pointer-events-none" data-alt="Front panel display of Fastoo One with symmetrical 1.1mm ultra-narrow bezels playing fluid 120Hz dynamic spectrum animation on OLED glass." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3cC9v12pr385B_4IIZDkMRJcMzRSoqFYu5TCbn28aY7ZflPeL9b2bhN1BM1Z_OEyAv06Wtzlc7WiWF0TxiQuUyIDhFsrj4j9-MuKsr-Mi_EHsCKGg8J9AOqiT8Vp8gi_B8pFam2Xgg-ENTbWUoGO3GU1lUtOUdvT6vpw4Ft-QwaXckQodLfyXzUsBRa1b3D9rhiyOAiDH3YkJb5xBAlQac1NpkyX5mUHoi6F3H_w"/>
+<span class="sr-only">120Hz LTPO Display</span>
+<div class="absolute inset-x-0 bottom-0 py-0.5 bg-surface-container-highest/90 backdrop-blur-xs text-center font-mono-data text-[9px] text-on-surface truncate px-1">
+                LTPO Display
+              </div>
+</button>
+<button class="gallery-thumb group relative aspect-square rounded-lg bg-surface-container-lowest p-space-xs shadow-sm flex flex-col justify-between overflow-hidden transition-all hover:bg-surface-container-low" onclick="updateGallery(3, this)">
+<img class="w-full h-full object-contain pointer-events-none" data-alt="CAD technical exploded render floating in mid-air displaying Snapdragon 8 Gen 3 SoC, 4200mm square vapor chamber, multi-layer graphite cooling, and dual battery cells." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZhI5oy2DulPMnDpGeIvdvyTkFFjnUJx3z1ZcrDMoh_mS6EyYW9TMFWPkjemwVa-JOvmaWdN5ROjpsvn0-S-Xt09WoMum9rSkW-QTbW_yrx--zFIzuytQ0tpV0Qp0NRRwOGqLKflBoT4VG6kp2UXiarcKQOMSkyZK2mZ8BwlJTHOoBfOoeW55pUpNV9psfVxGGZgJ0vTbNYdiwjPMcOWKbyQ81Mw6jNPZQL6TuwuI"/>
+<span class="sr-only">Exploded Internal Architecture</span>
+<div class="absolute inset-x-0 bottom-0 py-0.5 bg-surface-container-highest/90 backdrop-blur-xs text-center font-mono-data text-[9px] text-on-surface truncate px-1">
+                Exploded Architecture
+              </div>
+</button>
+<button class="gallery-thumb group relative aspect-square rounded-lg bg-surface-container-lowest p-space-xs shadow-sm flex flex-col justify-between overflow-hidden transition-all hover:bg-surface-container-low" onclick="updateGallery(4, this)">
+<img class="w-full h-full object-contain pointer-events-none" data-alt="Industrial recycled paper unboxing layout with compact 100W GaN hypercharger brick, braided 240W USB-C cable, and precision aluminum SIM pin tool." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZ5XLELEs0byN0nxiVMhdKqaCou1ZUxV3woePR5yFpvtp5tXuMvMuFKjbRIxaWLiVonLAJXyyVu_ooSkzaVuuYA2Dju3YQzl0qNli1VvzVTq2KouM8dsge6NXp7JIq9LkxseKd3SOCuoSNvpP_xra9_Pf9FfVAaBDylUkmK1aaK2hWCBnEO-GAyW0KOvrrAAFUV9rOee7FhF52zPw70tnZm53Qdz9fujF0nUXLGjU"/>
+<span class="sr-only">Packaging & GaN Charger</span>
+<div class="absolute inset-x-0 bottom-0 py-0.5 bg-surface-container-highest/90 backdrop-blur-xs text-center font-mono-data text-[9px] text-on-surface truncate px-1">
+                100W GaN Box
+              </div>
+</button>
+</div>
+<!-- Hardware Schematic Strip -->
+<div class="grid grid-cols-3 gap-space-xs pt-space-xs">
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center gap-space-xs shadow-sm">
+<span class="material-symbols-outlined text-primary text-[24px]">view_in_ar</span>
+<div>
+<div class="font-mono-data text-label-sm text-secondary uppercase">Chassis</div>
+<div class="font-label-md text-label-md font-semibold text-on-surface">Grade 5 Titanium</div>
+</div>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center gap-space-xs shadow-sm">
+<span class="material-symbols-outlined text-primary text-[24px]">thermostat</span>
+<div>
+<div class="font-mono-data text-label-sm text-secondary uppercase">Thermal Array</div>
+<div class="font-label-md text-label-md font-semibold text-on-surface">4200mm² Vapor</div>
+</div>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center gap-space-xs shadow-sm">
+<span class="material-symbols-outlined text-primary text-[24px]">bolt</span>
+<div>
+<div class="font-mono-data text-label-sm text-secondary uppercase">Charging Peak</div>
+<div class="font-label-md text-label-md font-semibold text-on-surface">100W HyperCharge</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Buy Box & Variant Configurator (5 Cols) -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<!-- Product Title & Social Trust -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-2">
+<span class="px-space-xs py-0.5 rounded bg-primary-fixed text-on-primary-fixed-variant font-mono-data text-label-sm font-semibold tracking-wider uppercase">
+                New Flagship
+              </span>
+<span class="font-mono-data text-body-sm text-secondary">SKU: FT-O2-512-WHT</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg font-bold text-on-surface tracking-tight leading-tight">
+              Fastoo One (Gen 2) — Translucent Matte Architecture
+            </h1>
+<div class="flex items-center gap-space-sm pt-space-xs flex-wrap">
+<div class="flex items-center gap-1 bg-surface-container-high px-space-xs py-0.5 rounded-full">
+<div class="flex text-amber-500">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-mono-data text-label-md font-bold text-on-surface ml-0.5">4.9</span>
+</div>
+<span class="text-outline-variant">•</span>
+<a class="font-label-md text-label-md text-primary hover:underline" href="#reviews">1,248 verified ratings</a>
+<span class="text-outline-variant">•</span>
+<span class="font-label-md text-label-md text-tertiary font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">thumb_up</span> 98% recommended
+              </span>
+</div>
+</div>
+<!-- Price & Tax Tier -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-1">
+<div class="flex items-baseline gap-space-sm flex-wrap">
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface font-mono-data" id="display-price">₹54,999</span>
+<del class="font-title text-title text-secondary font-mono-data line-through" id="display-mrp">₹62,999</del>
+<span class="px-space-xs py-0.5 rounded bg-on-background text-surface font-mono-data text-label-sm font-semibold">
+                Save ₹8,000 (13% Off)
+              </span>
+</div>
+<div class="font-body-sm text-body-sm text-secondary flex items-center gap-1">
+<span>Inclusive of all taxes</span>
+<span class="text-outline">•</span>
+<span class="font-mono-data text-on-surface-variant font-medium">GST 18% (₹8,389 input credit eligible)</span>
+</div>
+</div>
+<!-- Colorway Selector -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-semibold text-on-surface uppercase tracking-wider">
+                Select Finish: <span class="text-primary font-bold" id="selected-color-label">Ghost White (Translucent)</span>
+</span>
+<span class="font-mono-data text-body-sm text-secondary">Sapphire Matte</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<!-- Color 1 -->
+<button class="color-btn flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-lowest ring-2 ring-primary shadow-sm transition-all" onclick="selectColor('Ghost White (Translucent)', this)">
+<span class="w-4 h-4 rounded-full bg-slate-100 shadow-inner flex items-center justify-center">
+<span class="w-1.5 h-1.5 rounded-full bg-white"></span>
+</span>
+<span class="font-label-md text-label-md text-on-surface">Ghost White</span>
+</button>
+<!-- Color 2 -->
+<button class="color-btn flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-lowest hover:bg-surface-container-low shadow-sm transition-all text-on-surface" onclick="selectColor('Obsidian Black (Matte)', this)">
+<span class="w-4 h-4 rounded-full bg-slate-900 shadow-inner"></span>
+<span class="font-label-md text-label-md">Obsidian Black</span>
+</button>
+<!-- Color 3 -->
+<button class="color-btn flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-lowest hover:bg-surface-container-low shadow-sm transition-all text-on-surface" onclick="selectColor('Titanium Grey (Brushed)', this)">
+<span class="w-4 h-4 rounded-full bg-stone-400 shadow-inner"></span>
+<span class="font-label-md text-label-md">Titanium Grey</span>
+</button>
+</div>
+</div>
+<!-- Storage & RAM Variant Selector -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-semibold text-on-surface uppercase tracking-wider">
+                Configuration Tier
+              </span>
+<a class="font-mono-data text-body-sm text-primary hover:underline" href="#specifications">Compare Architecture</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-xs">
+<!-- Variant 1 -->
+<button class="variant-btn p-space-sm rounded-xl bg-surface-container-lowest text-left shadow-sm transition-all hover:bg-surface-container-low flex flex-col justify-between" onclick="selectVariant(49999, 56999, '12GB + 256GB', this)">
+<span class="font-label-md text-label-md font-bold text-on-surface">12GB + 256GB</span>
+<span class="font-mono-data text-body-sm text-secondary mt-1">UFS 4.0</span>
+<span class="font-mono-data text-title text-on-surface font-semibold mt-2">₹49,999</span>
+</button>
+<!-- Variant 2 (Active Default) -->
+<button class="variant-btn active p-space-sm rounded-xl bg-surface-container-lowest text-left shadow-sm ring-2 ring-primary transition-all flex flex-col justify-between relative" onclick="selectVariant(54999, 62999, '16GB + 512GB', this)">
+<span class="absolute -top-2 right-2 px-1.5 py-0.2 rounded-full bg-primary text-on-primary font-mono-data text-[9px] font-bold uppercase tracking-wider">
+                  Selected
+                </span>
+<span class="font-label-md text-label-md font-bold text-on-surface">16GB + 512GB</span>
+<span class="font-mono-data text-body-sm text-secondary mt-1">LPDDR5X Pro</span>
+<span class="font-mono-data text-title text-primary font-bold mt-2">₹54,999</span>
+</button>
+<!-- Variant 3 -->
+<button class="variant-btn p-space-sm rounded-xl bg-surface-container-lowest text-left shadow-sm transition-all hover:bg-surface-container-low flex flex-col justify-between" onclick="selectVariant(64999, 72999, '16GB + 1TB Special Edition', this)">
+<span class="font-label-md text-label-md font-bold text-on-surface">16GB + 1TB</span>
+<span class="font-mono-data text-body-sm text-secondary mt-1">Special Edition</span>
+<span class="font-mono-data text-title text-on-surface font-semibold mt-2">₹64,999</span>
+</button>
+</div>
+</div>
+<!-- Live Stock Dispatch Pill -->
+<div class="p-space-sm rounded-xl bg-tertiary-fixed/40 flex items-start gap-space-xs shadow-sm">
+<span class="relative flex h-3 w-3 mt-1 shrink-0">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-tertiary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-3 w-3 bg-tertiary"></span>
+</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold text-on-tertiary-fixed">
+                In Stock: 42 units available in Mumbai Warehouse
+              </span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">
+                Order within <span class="font-mono-data font-bold text-on-surface">2 hrs 14 mins</span> for Guaranteed Same-Day Dispatch.
+              </span>
+</div>
+</div>
+<!-- Purchase Call To Actions -->
+<div class="flex flex-col sm:flex-row items-center gap-space-sm pt-space-xs">
+<button class="w-full sm:flex-1 py-space-sm px-space-md rounded-full bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-md text-label-md font-semibold flex items-center justify-center gap-2 shadow-sm transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+<span>Add to Cart</span>
+</button>
+<button class="w-full sm:flex-1 py-space-sm px-space-md rounded-full bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md font-bold flex items-center justify-center gap-2 shadow-md transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined text-[20px]">flash_on</span>
+<span>Instant Buy Now</span>
+</button>
+</div>
+<!-- Razorpay Offers & Bank Accords -->
+<div class="rounded-xl bg-surface-container-lowest p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md font-bold text-on-surface uppercase tracking-wider flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-primary">account_balance</span>
+                Direct Banking & Razorpay Offers
+              </span>
+<span class="font-label-sm text-label-sm text-primary font-semibold">2 Active</span>
+</div>
+<div class="flex flex-col gap-space-xs text-body-sm">
+<div class="p-space-xs rounded-lg bg-surface-container-low flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[18px] mt-0.5">percent</span>
+<div>
+<span class="font-semibold text-on-surface">₹4,000 Instant Discount</span>
+<span class="text-secondary block">On HDFC & ICICI Bank Credit Cards. Code applied automatically at checkout.</span>
+</div>
+</div>
+<div class="p-space-xs rounded-lg bg-surface-container-low flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-tertiary text-[18px] mt-0.5">schedule</span>
+<div>
+<span class="font-semibold text-on-surface">No Cost EMI from ₹4,583/month</span>
+<span class="text-secondary block">Up to 12 months with zero down-payment and zero interest.</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Pincode Delivery Estimator -->
+<div class="rounded-xl bg-surface-container-lowest p-space-md shadow-sm flex flex-col gap-space-xs">
+<span class="font-label-md text-label-md font-semibold text-on-surface uppercase tracking-wider">
+              Logistics Delivery Check
+            </span>
+<div class="flex items-center gap-space-xs">
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-3 top-2.5 text-secondary text-[18px]">location_on</span>
+<input class="w-full bg-surface-container-low pl-9 pr-space-sm py-2 rounded-full font-mono-data text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary shadow-inner" id="pincode-input" maxlength="6" type="text" value="400001"/>
+</div>
+<button class="px-space-md py-2 rounded-full bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-md text-label-md font-semibold transition-colors" onclick="checkPincode()">
+                Verify
+              </button>
+</div>
+<div class="font-body-sm text-body-sm text-tertiary flex items-center gap-1.5 pt-1" id="pincode-result">
+<span class="material-symbols-outlined text-[16px]">local_shipping</span>
+<span>Express Delivery by <strong>Tomorrow, 2:00 PM</strong> to Mumbai 400001 with <strong>Free Secure Shipping</strong>.</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Tabular Tech Architecture Specifications (Section 3) -->
+<section class="mt-space-xl pt-space-lg flex flex-col gap-space-lg" id="specifications">
+<div class="flex flex-col gap-space-xs max-w-2xl">
+<span class="font-mono-data text-label-md font-semibold text-primary uppercase tracking-widest">// Hardware Blueprint</span>
+<h2 class="font-headline-lg text-headline-lg font-bold text-on-surface tracking-tight">Grouped Technical Specifications</h2>
+<p class="font-body-md text-body-md text-secondary">
+            Meticulously engineered from substrate to sapphire glass. Complete audited metrics tested under Fastoo Lab Standards (FLS-2025).
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Category 1: Display -->
+<div class="rounded-xl bg-surface-container-lowest p-space-md shadow-sm flex flex-col">
+<div class="flex items-center gap-space-xs pb-space-sm text-primary">
+<span class="material-symbols-outlined text-[24px]">smartphone</span>
+<h3 class="font-title text-title font-bold text-on-surface">Display Architecture</h3>
+</div>
+<div class="flex flex-col text-body-sm divide-y-0">
+<div class="flex items-center justify-between py-2.5 bg-surface-container-low px-space-sm rounded-lg mb-1">
+<span class="text-secondary">Panel Technology</span>
+<span class="font-mono-data font-semibold text-on-surface text-right">6.74" LTPO OLED (10-bit HDR)</span>
+</div>
+<div class="flex items-center justify-between py-2.5 px-space-sm">
+<span class="text-secondary">Refresh Dynamic Rate</span>
+<span class="font-mono-data font-semibold text-on-surface text-right">1 - 120Hz Variable Micro-Step</span>
+</div>
+<div class="flex items-center justify-between py-2.5 bg-surface-container-low px-space-sm rounded-lg mb-1">
+<span class="text-secondary">Peak Luminance</span>
+<span class="font-mono-data font-semibold text-on-surface text-right">2,600 nits Peak Outdoor HDR</span>
+</div>
+<div class="flex items-center justify-between py-2.5 px-space-sm">
+<span class="text-secondary">Color Calibration</span>
+<span class="font-mono-data font-semibold text-on-surface text-right">ΔE < 0.35, 100% DCI-P3</span>
+</div>
+<div class="flex items-center justify-between py-2.5 bg-surface-container-low px-space-sm rounded-lg">
+<span class="text-secondary">Protective Crystal</span>
+<span class="font-mono-data font-semibold text-on-surface text-right">Corning Gorilla Glass Armor</span>
+</div>
+</div>
+</div>
+<!-- Category 2: Performance & Silicon -->
+<div class="rounded-xl bg-surface-container-lowest p-space-md shadow-sm flex flex-col">
+<div class="flex items-center gap-space-xs pb-space-sm text-primary">
+<span class="material-symbols-outlined text-[24px]">memory</span>
+<h3 class="font-title text-title font-bold text-on-surface">Compute & Thermals</h3>
+</div>
+<div class="flex flex-col text-body-sm">
+<div class="flex items-center justify-between py-2.5 bg-surface-container-low px-space-sm rounded-lg mb-1">
+<span class="text-secondary">Application Processor</span>
+<span class="font-mono-data font-semibold text-on-surface text-right">Qualcomm Snapdragon 8 Gen 3 (4nm)</span>
+</div>
+<div class="flex items-center justify-between py-2.5 px-space-sm">
+<span class="text-secondary">GPU Engine</span>
+<span class="font-mono-data font-semibold text-on-surface text-right">Adreno 750 (Hardware Ray-Tracing)</span>
+</div>
+<div class="flex items-center justify-between py-2.5 bg-surface-container-low px-space-sm rounded-lg mb-1">
+<span class="text-secondary">Vapor Chamber Area</span>
+<span class="font-mono-data font-semibold text-on-surface text-right">4,200mm² Dual-Stack Micro-Capillary</span>
+</div>
+<div class="flex items-center justify-between py-2.5 px-space-sm">
+<span class="text-secondary">NPU TOPS</span>
+<span class="font-mono-data font-semibold text-on-surface text-right">45 TOPS On-Device Neural Co-processor</span>
+</div>
+<div class="flex items-center justify-between py-2.5 bg-surface-container-low px-space-sm rounded-lg">
+<span class="text-secondary">RAM & Bus</span>
+<span class="font-mono-data font-semibold text-on-surface text-right">LPDDR5X @ 8533 Mbps Quad-Channel</span>
+</div>
+</div>
+</div>
+<!-- Category 3: Imaging Array -->
+<div class="rounded-xl bg-surface-container-lowest p-space-md shadow-sm flex flex-col">
+<div class="flex items-center gap-space-xs pb-space-sm text-primary">
+<span class="material-symbols-outlined text-[24px]">photo_camera</span>
+<h3 class="font-title text-title font-bold text-on-surface">Optical System</h3>
+</div>
+<div class="flex flex-col text-body-sm">
+<div class="flex items-center justify-between py-2.5 bg-surface-container-low px-space-sm rounded-lg mb-1">
+<span class="text-secondary">Primary Sensor</span>
+<span class="font-mono-data font-semibold text-on-surface text-right">50MP Sony LYT-900 (1.0-inch, f/1.63, OIS)</span>
+</div>
+<div class="flex items-center justify-between py-2.5 px-space-sm">
+<span class="text-secondary">Ultra-Wide Lens</span>
+<span class="font-mono-data font-semibold text-on-surface text-right">50MP f/2.0 (114° FOV, 3.5cm Macro)</span>
+</div>
+<div class="flex items-center justify-between py-2.5 bg-surface-container-low px-space-sm rounded-lg mb-1">
+<span class="text-secondary">Periscope Telephoto</span>
+<span class="font-mono-data font-semibold text-on-surface text-right">64MP 3x Optical, 120x Ultra-Zoom</span>
+</div>
+<div class="flex items-center justify-between py-2.5 px-space-sm">
+<span class="text-secondary">Video Master Mode</span>
+<span class="font-mono-data font-semibold text-on-surface text-right">8K @ 30fps / 4K @ 120fps 10-bit Log</span>
+</div>
+<div class="flex items-center justify-between py-2.5 bg-surface-container-low px-space-sm rounded-lg">
+<span class="text-secondary">Front Camera</span>
+<span class="font-mono-data font-semibold text-on-surface text-right">32MP Quad-Bayer with Eye-AF</span>
+</div>
+</div>
+</div>
+<!-- Category 4: Power & Structural -->
+<div class="rounded-xl bg-surface-container-lowest p-space-md shadow-sm flex flex-col">
+<div class="flex items-center gap-space-xs pb-space-sm text-primary">
+<span class="material-symbols-outlined text-[24px]">battery_charging_full</span>
+<h3 class="font-title text-title font-bold text-on-surface">Battery, Ingress & Chassis</h3>
+</div>
+<div class="flex flex-col text-body-sm">
+<div class="flex items-center justify-between py-2.5 bg-surface-container-low px-space-sm rounded-lg mb-1">
+<span class="text-secondary">Battery Density</span>
+<span class="font-mono-data font-semibold text-on-surface text-right">5,400mAh Silicon-Carbon Dual-Cell</span>
+</div>
+<div class="flex items-center justify-between py-2.5 px-space-sm">
+<span class="text-secondary">Wired Charging</span>
+<span class="font-mono-data font-semibold text-on-surface text-right">100W Fastoo GaN (0-100% in 22 mins)</span>
+</div>
+<div class="flex items-center justify-between py-2.5 bg-surface-container-low px-space-sm rounded-lg mb-1">
+<span class="text-secondary">Wireless Standard</span>
+<span class="font-mono-data font-semibold text-on-surface text-right">50W Qi2 AirCharge Magnetic</span>
+</div>
+<div class="flex items-center justify-between py-2.5 px-space-sm">
+<span class="text-secondary">Ingress Protection</span>
+<span class="font-mono-data font-semibold text-on-surface text-right">IP68 (1.5m Submersion, 30 min)</span>
+</div>
+<div class="flex items-center justify-between py-2.5 bg-surface-container-low px-space-sm rounded-lg">
+<span class="text-secondary">Chassis Integrity</span>
+<span class="font-mono-data font-semibold text-on-surface text-right">Grade 5 Titanium + 100% Recycled Alu</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Customer Ratings & Verified Reviews (Section 4) -->
+<section class="mt-space-xl pt-space-lg pb-space-xl flex flex-col gap-space-lg" id="reviews">
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs max-w-xl">
+<span class="font-mono-data text-label-md font-semibold text-primary uppercase tracking-widest">// User Diagnostics</span>
+<h2 class="font-headline-lg text-headline-lg font-bold text-on-surface tracking-tight">Verified Hardware Feedback</h2>
+<p class="font-body-md text-body-md text-secondary">
+              Real telemetry and field reviews from engineers, photographers, and early production adopters across India.
+            </p>
+</div>
+<button class="px-space-md py-space-xs rounded-full bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-md text-label-md font-semibold transition-colors shadow-sm self-start sm:self-auto flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px]">rate_review</span>
+<span>Write a Lab Review</span>
+</button>
+</div>
+<!-- Rating Summary Bar Breakdown Box -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-4 flex flex-col items-center justify-center text-center p-space-md bg-surface-container-low rounded-lg">
+<div class="font-display text-display font-bold text-on-surface font-mono-data leading-none">4.9</div>
+<div class="flex text-amber-500 my-space-xs">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-label-md text-label-md font-semibold text-on-surface">Computed from 1,248 purchasers</span>
+<span class="font-mono-data text-label-sm text-secondary mt-0.5">98.2% Satisfaction Threshold</span>
+</div>
+<!-- Rating Breakdown Bars -->
+<div class="md:col-span-8 flex flex-col gap-2">
+<!-- 5 Star -->
+<div class="flex items-center gap-space-sm font-mono-data text-body-sm">
+<span class="w-8 font-semibold text-on-surface">5★</span>
+<div class="flex-1 h-2.5 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 88%"></div>
+</div>
+<span class="w-12 text-right text-secondary">88%</span>
+</div>
+<!-- 4 Star -->
+<div class="flex items-center gap-space-sm font-mono-data text-body-sm">
+<span class="w-8 font-semibold text-on-surface">4★</span>
+<div class="flex-1 h-2.5 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-primary/70 rounded-full" style="width: 9%"></div>
+</div>
+<span class="w-12 text-right text-secondary">9%</span>
+</div>
+<!-- 3 Star -->
+<div class="flex items-center gap-space-sm font-mono-data text-body-sm">
+<span class="w-8 font-semibold text-on-surface">3★</span>
+<div class="flex-1 h-2.5 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-secondary/50 rounded-full" style="width: 2%"></div>
+</div>
+<span class="w-12 text-right text-secondary">2%</span>
+</div>
+<!-- 2 Star -->
+<div class="flex items-center gap-space-sm font-mono-data text-body-sm">
+<span class="w-8 font-semibold text-on-surface">2★</span>
+<div class="flex-1 h-2.5 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-secondary/30 rounded-full" style="width: 0.6%"></div>
+</div>
+<span class="w-12 text-right text-secondary">0.6%</span>
+</div>
+<!-- 1 Star -->
+<div class="flex items-center gap-space-sm font-mono-data text-body-sm">
+<span class="w-8 font-semibold text-on-surface">1★</span>
+<div class="flex-1 h-2.5 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-error rounded-full" style="width: 0.4%"></div>
+</div>
+<span class="w-12 text-right text-secondary">0.4%</span>
+</div>
+</div>
+</div>
+<!-- 3 Verified Buyer Review Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Review Card 1 -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex text-amber-500">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-mono-data text-label-sm text-secondary">2 days ago</span>
+</div>
+<h4 class="font-title text-title font-bold text-on-surface">Translucent glyph lighting is actually functional</h4>
+<p class="font-body-md text-body-md text-secondary">
+                The Sony LYT-900 1-inch sensor performs beyond expectations in Mumbai night street photography. The glyph notifications let me mute all ringers during client meetings without missing urgent direct pings.
+              </p>
+</div>
+<div class="flex items-center justify-between pt-space-xs bg-surface-container-low -mx-space-md -mb-space-md p-space-sm rounded-b-xl">
+<div class="flex items-center gap-space-xs">
+<div class="w-7 h-7 rounded-full bg-primary-container text-on-primary font-mono-data text-label-md flex items-center justify-center font-bold">
+                  VR
+                </div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Vikramaditya R.</span>
+<span class="font-mono-data text-label-sm text-secondary">Bengaluru, IN</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-mono-data text-label-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">verified</span> Verified Order
+              </span>
+</div>
+</div>
+<!-- Review Card 2 -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex text-amber-500">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-mono-data text-label-sm text-secondary">5 days ago</span>
+</div>
+<h4 class="font-title text-title font-bold text-on-surface">Thermal dissipation is rock solid</h4>
+<p class="font-body-md text-body-md text-secondary">
+                Running local ONNX models for computer vision code testing. The 4200mm² vapor chamber maintains 41°C max even after 45 minutes of constant load. Grade 5 titanium frame has zero flex.
+              </p>
+</div>
+<div class="flex items-center justify-between pt-space-xs bg-surface-container-low -mx-space-md -mb-space-md p-space-sm rounded-b-xl">
+<div class="flex items-center gap-space-xs">
+<div class="w-7 h-7 rounded-full bg-secondary-fixed text-on-secondary-fixed font-mono-data text-label-md flex items-center justify-center font-bold">
+                  SK
+                </div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Dr. Samira K.</span>
+<span class="font-mono-data text-label-sm text-secondary">Pune, IN</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-mono-data text-label-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">verified</span> Verified Order
+              </span>
+</div>
+</div>
+<!-- Review Card 3 -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex text-amber-500">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[18px] text-outline-variant">star</span>
+</div>
+<span class="font-mono-data text-label-sm text-secondary">1 week ago</span>
+</div>
+<h4 class="font-title text-title font-bold text-on-surface">100W GaN included in box is pure relief</h4>
+<p class="font-body-md text-body-md text-secondary">
+                Most companies removed bricks from packaging. Fastoo includes the 100W multi-voltage brick and high-density cable. Charging from 12% to 100% took exactly 21 mins 40 secs.
+              </p>
+</div>
+<div class="flex items-center justify-between pt-space-xs bg-surface-container-low -mx-space-md -mb-space-md p-space-sm rounded-b-xl">
+<div class="flex items-center gap-space-xs">
+<div class="w-7 h-7 rounded-full bg-primary-container text-on-primary font-mono-data text-label-md flex items-center justify-center font-bold">
+                  AM
+                </div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Ananya M.</span>
+<span class="font-mono-data text-label-sm text-secondary">New Delhi, IN</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-mono-data text-label-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">verified</span> Verified Order
+              </span>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+<!-- Interactive Logic Script -->
+<script>
+    const galleryAltMap = [
+      "Futuristic flagship smartphone Fastoo One Gen 2 displaying a sleek translucent glass back cover revealing industrial micro-components and illuminated glyph light strips. High-precision matte titanium frame with chamfered edges, minimalist industrial studio product photography on clean surgical white background with soft diffused ambient shadows.",
+      "Extreme macro close-up of matte aerospace grade titanium side rails showing antenna band injection and precision milled volume rocker, 7.8mm razor slim profile.",
+      "Front panel display of Fastoo One with symmetrical 1.1mm ultra-narrow bezels playing fluid 120Hz dynamic spectrum animation on OLED glass.",
+      "CAD technical exploded render floating in mid-air displaying Snapdragon 8 Gen 3 SoC, 4200mm square vapor chamber, multi-layer graphite cooling, and dual battery cells.",
+      "Industrial recycled paper unboxing layout with compact 100W GaN hypercharger brick, braided 240W USB-C cable, and precision aluminum SIM pin tool."
+    ];
+
+    function updateGallery(index, el) {
+      const mainImg = document.getElementById('main-gallery-img');
+      if (mainImg) {
+        mainImg.setAttribute('data-alt', galleryAltMap[index]);
+        // Trigger subtle pulse transition
+        mainImg.classList.add('opacity-80');
+        setTimeout(() => mainImg.classList.remove('opacity-80'), 150);
+      }
+      document.querySelectorAll('.gallery-thumb').forEach(btn => {
+        btn.classList.remove('ring-2', 'ring-primary');
+      });
+      el.classList.add('ring-2', 'ring-primary');
+    }
+
+    function selectColor(colorName, el) {
+      document.getElementById('selected-color-label').innerText = colorName;
+      document.querySelectorAll('.color-btn').forEach(btn => {
+        btn.classList.remove('ring-2', 'ring-primary');
+      });
+      el.classList.add('ring-2', 'ring-primary');
+    }
+
+    function selectVariant(price, mrp, label, el) {
+      document.getElementById('display-price').innerText = '₹' + price.toLocaleString('en-IN');
+      document.getElementById('display-mrp').innerText = '₹' + mrp.toLocaleString('en-IN');
+      document.querySelectorAll('.variant-btn').forEach(btn => {
+        btn.classList.remove('active', 'ring-2', 'ring-primary');
+        const badge = btn.querySelector('.uppercase');
+        if (badge) badge.remove();
+      });
+      el.classList.add('active', 'ring-2', 'ring-primary');
+      const badge = document.createElement('span');
+      badge.className = "absolute -top-2 right-2 px-1.5 py-0.2 rounded-full bg-primary text-on-primary font-mono-data text-[9px] font-bold uppercase tracking-wider";
+      badge.innerText = "Selected";
+      el.appendChild(badge);
+    }
+
+    function checkPincode() {
+      const pin = document.getElementById('pincode-input').value.trim();
+      const res = document.getElementById('pincode-result');
+      if (pin.length === 6 && !isNaN(pin)) {
+        res.innerHTML = '<span class="material-symbols-outlined text-[16px] text-tertiary">check_circle</span><span>Express Delivery available for PIN <strong>' + pin + '</strong> — Arriving <strong>Tomorrow by 2:00 PM</strong> with Priority Dispatch.</span>';
+      } else {
+        res.innerHTML = '<span class="material-symbols-outlined text-[16px] text-error">error</span><span class="text-error">Please enter a valid 6-digit Indian postal code.</span>';
+      }
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-low pt-space-xl pb-space-lg"><div class="max-w-[1440px] mx-auto px-margin"><div class="grid grid-cols-1 md:grid-cols-4 gap-gutter pb-space-xl"><div class="flex items-center gap-space-sm p-space-md rounded-xl bg-surface-container-lowest shadow-[0_1px_4px_rgba(0,0,0,0.02)]"><span class="material-symbols-outlined text-primary text-[28px]">verified</span><div><div class="font-label-md text-label-md font-semibold text-on-surface">1 Year Comprehensive</div><div class="font-body-sm text-body-sm text-secondary">Genuine brand warranty</div></div></div><div class="flex items-center gap-space-sm p-space-md rounded-xl bg-surface-container-lowest shadow-[0_1px_4px_rgba(0,0,0,0.02)]"><span class="material-symbols-outlined text-primary text-[28px]">swap_horizontal_circle</span><div><div class="font-label-md text-label-md font-semibold text-on-surface">7-Day Replacement</div><div class="font-body-sm text-body-sm text-secondary">Zero hassle pickup & check</div></div></div><div class="flex items-center gap-space-sm p-space-md rounded-xl bg-surface-container-lowest shadow-[0_1px_4px_rgba(0,0,0,0.02)]"><span class="material-symbols-outlined text-primary text-[28px]">lock</span><div><div class="font-label-md text-label-md font-semibold text-on-surface">Razorpay & UPI 256-bit</div><div class="font-body-sm text-body-sm text-secondary">Direct bank-grade security</div></div></div><div class="flex items-center gap-space-sm p-space-md rounded-xl bg-surface-container-lowest shadow-[0_1px_4px_rgba(0,0,0,0.02)]"><span class="material-symbols-outlined text-primary text-[28px]">receipt_long</span><div><div class="font-label-md text-label-md font-semibold text-on-surface">GST Compliant Invoicing</div><div class="font-body-sm text-body-sm text-secondary">Instant B2B tax input credit</div></div></div></div><div class="grid grid-cols-1 md:grid-cols-12 gap-gutter py-space-xl"><div class="md:col-span-5 flex flex-col gap-space-sm"><div class="flex items-center gap-space-xs"><img alt="Fastoo Logo" class="h-6 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDFB7A-t8HQrryTrYIsA-eoBgXkFpiyEWu5vyUxUh2We_jA1RwVABK13vAVO5cPJzYDkx4PpI5DnBfk8H2KWdJdNebjrhq0jEbs5KEDqgfotzd_C0jxCaC7i6kxY4Nyww1loPXIAaIUEyeRxr9eyGegECzRtm8HsIfO54n_uk78gruwS6Uod47LMljIWwujc-quEEMtCHRbucH9D5NY-DkMgiXH8uWauGOiwj1iGe_S"/><span class="font-headline-sm text-headline-sm font-bold text-on-surface tracking-tight">fastoo</span></div><p class="font-body-sm text-body-sm text-secondary max-w-sm">Engineering-grade consumer electronics, performance computing, and tactile hardware curated for engineers, designers, and enthusiasts.</p><div class="flex items-center gap-space-xs mt-space-sm"><input class="bg-surface-container-lowest px-space-md py-space-xs rounded-full font-body-sm text-body-sm text-on-surface placeholder:text-secondary focus:outline-none w-64 shadow-[0_1px_4px_rgba(0,0,0,0.02)]" placeholder="Join hardware dispatches (email)" type="email"/><button class="bg-primary-container text-on-primary font-label-md text-label-md px-space-md py-space-xs rounded-full hover:bg-primary transition-colors">Subscribe</button></div></div><div class="md:col-span-2 flex flex-col gap-space-xs"><div class="font-label-md text-label-md font-semibold text-on-surface uppercase tracking-wider mb-space-xs">Hardware</div><a class="font-body-sm text-body-sm text-secondary hover:text-on-surface transition-colors" href="#">Custom Silicon Rigs</a><a class="font-body-sm text-body-sm text-secondary hover:text-on-surface transition-colors" href="#">Spatial ANC Monitors</a><a class="font-body-sm text-body-sm text-secondary hover:text-on-surface transition-colors" href="#">High-C-Rate GaN Pods</a><a class="font-body-sm text-body-sm text-secondary hover:text-on-surface transition-colors" href="#">Smart Wearable Nodes</a></div><div class="md:col-span-2 flex flex-col gap-space-xs"><div class="font-label-md text-label-md font-semibold text-on-surface uppercase tracking-wider mb-space-xs">Support & Trust</div><a class="font-body-sm text-body-sm text-secondary hover:text-on-surface transition-colors" href="#">Diagnostic Labs</a><a class="font-body-sm text-body-sm text-secondary hover:text-on-surface transition-colors" href="#">Track Consignments</a><a class="font-body-sm text-body-sm text-secondary hover:text-on-surface transition-colors" href="#">Firmware Updates</a><a class="font-body-sm text-body-sm text-secondary hover:text-on-surface transition-colors" href="#">B2B Enterprise Quotes</a></div><div class="md:col-span-3 flex flex-col gap-space-xs"><div class="font-label-md text-label-md font-semibold text-on-surface uppercase tracking-wider mb-space-xs">Operations Hub</div><span class="font-body-sm text-body-sm text-secondary">Fastoo Labs India Pvt. Ltd.</span><span class="font-body-sm text-body-sm text-secondary">BKC Complex, Bandra East, Mumbai 400051</span><span class="font-mono-data text-body-sm text-primary font-medium mt-space-xs">support@fastoo.hardware</span></div></div><div class="pt-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-sm"><span class="font-body-sm text-body-sm text-secondary">© 2025 Fastoo Technologies. Precision Engineered. All rights reserved.</span><div class="flex items-center gap-space-md font-body-sm text-body-sm text-secondary"><a class="hover:text-on-surface transition-colors" href="#">Privacy Policy</a><a class="hover:text-on-surface transition-colors" href="#">Terms of Hardware Sale</a><a class="hover:text-on-surface transition-colors" href="#">Compliance & Certifications</a></div></div></div></footer></body></html>
